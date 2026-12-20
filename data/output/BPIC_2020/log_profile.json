@@ -1,5 +1,5 @@
 {
-  "log_name": "BPIC20_PrepaidTravelCost",
+  "log_name": "BPIC_2020",
   "basics": {
     "event_count": 18246,
     "case_count": 2099,
@@ -20,29 +20,29 @@
     "loop_rate": 0.122
   },
   "time": {
-    "log_start": "2017-01-09T14:48:43+00:00",
-    "log_end": "2019-02-21T11:11:10+00:00",
+    "log_start": "2017-01-09T13:48:43+00:00",
+    "log_end": "2019-02-21T10:11:10+00:00",
     "time_span_seconds": 66774147.0,
     "time_span_days": 772.85,
     "throughput_time_seconds": {
-      "mean": 3189741.41,
-      "median": 2079677.0,
-      "stdev": 3409197.47,
+      "mean": 3189393.8,
+      "median": 2078565.5,
+      "stdev": 3408833.91,
       "min": 570.0,
       "max": 28077926.0
     },
     "inter_event_delta_seconds": {
-      "mean": 413261.85,
-      "median": 80851.0,
-      "stdev": 1349208.67,
-      "variance": 1820364048122.65
+      "mean": 413319.2,
+      "median": 80855.0,
+      "stdev": 1349213.27,
+      "variance": 1820376446019.59
     },
     "inter_case_arrival_seconds": {
       "mean": 29660.46,
       "median": 3271.0,
-      "stdev": 80901.4
+      "stdev": 80903.83
     },
-    "concurrent_pair_rate": 0.0043
+    "concurrent_pair_rate": 0.004
   },
   "attributes": {
     "source_attribute": "org:resource",

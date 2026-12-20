@@ -20,27 +20,27 @@
     "loop_rate": 0.0635
   },
   "time": {
-    "log_start": "2010-10-02T09:20:39.266000+00:00",
-    "log_end": "2012-01-23T15:42:54.644000+00:00",
-    "time_span_seconds": 41322135.378,
-    "time_span_days": 478.27,
+    "log_start": "2010-10-02T07:20:39.266000+00:00",
+    "log_end": "2012-01-23T14:42:54.644000+00:00",
+    "time_span_seconds": 41325735.378,
+    "time_span_days": 478.31,
     "throughput_time_seconds": {
-      "mean": 508459.83,
+      "mean": 508388.81,
       "median": 10705.5,
-      "stdev": 1372119.33,
+      "stdev": 1371926.79,
       "min": 56.2,
-      "max": 23836141.52
+      "max": 23832541.52
     },
     "inter_event_delta_seconds": {
-      "mean": 93819.13,
+      "mean": 93806.03,
       "median": 37.4,
-      "stdev": 564195.56,
-      "variance": 318316631906.44
+      "stdev": 564104.02,
+      "variance": 318213343631.01
     },
     "inter_case_arrival_seconds": {
-      "mean": 28835.96,
+      "mean": 28838.47,
       "median": 3181.99,
-      "stdev": 70906.11
+      "stdev": 70920.19
     },
     "concurrent_pair_rate": 0.0
   },

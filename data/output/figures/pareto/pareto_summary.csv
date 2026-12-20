@@ -1,0 +1,5 @@
+log_name,plain_configurations,missing_objectives,plotted_configurations,eligible_configurations,pareto_configurations,pareto_points
+env_permit,360,66,294,50,2,2
+Sepsis,360,182,178,83,6,6
+BPIC_2012_O,360,57,303,102,3,3
+BPIC_2020,360,27,333,167,5,5

@@ -20,29 +20,29 @@
     "loop_rate": 0.7086
   },
   "time": {
-    "log_start": "2013-11-07T08:18:29+00:00",
-    "log_end": "2015-06-05T12:25:11+00:00",
-    "time_span_seconds": 49694802.0,
-    "time_span_days": 575.17,
+    "log_start": "2013-11-07T07:18:29+00:00",
+    "log_end": "2015-06-05T10:25:11+00:00",
+    "time_span_seconds": 49691202.0,
+    "time_span_days": 575.13,
     "throughput_time_seconds": {
-      "mean": 2459751.08,
+      "mean": 2459733.94,
       "median": 461668.5,
-      "stdev": 5230428.56,
+      "stdev": 5230403.11,
       "min": 122.0,
       "max": 36488789.0
     },
     "inter_event_delta_seconds": {
-      "mean": 182345.29,
-      "median": 393.5,
-      "stdev": 1494701.64,
-      "variance": 2234133005024.1
+      "mean": 184216.88,
+      "median": 423.0,
+      "stdev": 1502237.08,
+      "variance": 2256716259193.3
     },
     "inter_case_arrival_seconds": {
       "mean": 39207.71,
       "median": 24321.0,
-      "stdev": 41632.43
+      "stdev": 41631.81
     },
-    "concurrent_pair_rate": 0.314
+    "concurrent_pair_rate": 0.3069
   },
   "attributes": {
     "source_attribute": "org:group",
